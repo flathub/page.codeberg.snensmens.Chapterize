@@ -19,5 +19,5 @@ modules:
       - type: git
         url: https://codeberg.org/snensmens/Chapterize.git
         tag: "2026.0.6"
-        commit: 5fc8a73eda6e2a77a4bb6f7de5a2b550bf21e07f
+        commit: 2e08ceb59cb6a715d23e0bce11d2f7da8e3091ce
 
